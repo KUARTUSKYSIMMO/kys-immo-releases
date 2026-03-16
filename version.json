@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "download_url": "",
-  "message": ""
+  "version": "1.2.0",
+  "download_url": "https://github.com/KUARTUSKYSIMMO/kys-immo-releases/releases/download/v1.2.0/KYS_IMMO_Setup_v1.2.0.exe",
+  "message": "Nouveautés v1.2.0 :\n- Menu sidebar avec boutons arrondis\n- Activation licence depuis Paramètres\n- Gestion et suppression des comptes admins\n- Correction bandeau trial"
 }
